@@ -4,7 +4,7 @@
 - A Native Extension là sự kết hợp của:
 	+ ActionScript classes.
 	+ Native code.
-Tuy nhiên với tư cách nhà phát triển ứng dụng AIR sử dụng một phần mở rộng gốc, bạn chỉ cần làm việc với các lớp ActionScript.
+>Tuy nhiên với tư cách nhà phát triển ứng dụng AIR sử dụng một phần mở rộng gốc, bạn chỉ cần làm việc với các lớp ActionScript.
 
 - Native Extensions hữu ích trong các tình huống sau:
 	+ Thực hiện mã nguồn gốc cung cấp truy cập vào các tính năng nền tảng cụ thể. Các tính năng cụ thể nền tảng này không có sẵn trong các lớp ActionScript được xây dựng và không thể thực hiện trong các lớp ActionScript dành riêng cho ứng dụng. Việc triển khai mã nguồn gốc có thể cung cấp các chức năng như vậy vì nó có quyền truy cập phần cứng và phần mềm cụ thể dành riêng cho thiết bị
@@ -57,7 +57,7 @@ Bước 3. Code phần native
 Bước 4. Build phần ActionScript và native, tạo file extension descriptor, đóng gói extension và các resources kèm theo, sử dụng ADT để gói ứng dụng sử dụng các native extensions. Bạn không thể gói ứng dụng bằng Flash Professional CS5.5 hoặc Flash Builder 4.5.1.
  Lưu ý về ADT:
 
-- AIR Developr Tool (ADT) là một công cụ dòng lệnh đa mục đích để phát triển các ứng dụng AIR. Bạn có thể sử dụng ADT để thực hiện các tác vụ sau:
+- AIR Developer Tool (ADT) là một công cụ dòng lệnh đa mục đích để phát triển các ứng dụng AIR. Bạn có thể sử dụng ADT để thực hiện các tác vụ sau:
 
 	+ Gói ứng dụng AIR dưới dạng tệp .air cài đặt .air
 	+ Gói ứng dụng AIR như một trình cài đặt gốc - ví dụ như tệp cài đặt .exe trên Windows, .ipa trên iOS hoặc .apk trên Android
