@@ -1,6 +1,19 @@
 # Android
 
-//TODO
+Yêu cầu:
+* Adobe Flex SDK 4.15.0
+
+* Adobe AIR SDK 3.4 trở lên
+
+* Flash Builder 4.7
+
+* Điện thoại Android API level lớn hơn hoặc bằng 15
+
+Tiến hành tạo project và thêm ANE vào tương tự như phần [Sử dụng ANE trong project Adobe AIR](./ANE-Demo-app)
+
+Bấm chọn debug và chọn debug trên máy 
+
+![Debug Android](./debugging-android.png)
 
 # iOS
 
