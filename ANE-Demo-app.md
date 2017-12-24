@@ -11,6 +11,7 @@
 
 ![Add ANE](./add-ane.png)
 * Chọn Flex Build Packaging -> Google Android -> Native Extension -> bấm tích vào ô Package -> OK. Làm tương tự với Apple iOS trong trường hợp có hỗ trợ Apple iOS
+
 ![Add ANE Packaging](./add-ane-packaging.png)
 
 2. Sử dụng ANE
