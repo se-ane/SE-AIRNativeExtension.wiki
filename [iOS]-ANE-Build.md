@@ -1,6 +1,6 @@
 # Build from source
 
-## Thiết lập môi trường
+## Thiết lập
 
 Yêu cầu:
 
