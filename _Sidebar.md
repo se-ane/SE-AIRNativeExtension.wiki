@@ -12,4 +12,4 @@
 
 * Sử dụng ANE trong project Adobe AIR
 
-* [Debugging & Testing](./debug-and-test)
+* [Debugging & Testing](./Debugging-and-Testing)
