@@ -6,9 +6,12 @@
 ## Development:
 1. Thêm ANE vào project: 
 * Tạo 1 package _ane_ và copy file build *.ane vào để tiện quản lý
+
 * Thêm ANE vào project: Click chuột phải vào project -> Properties -> Flex Build Path -> Native Extension -> Add ANE -> Chọn browse đến file *.ane trong project
+
 ![Add ANE](./add-ane.png)
 * Chọn Flex Build Packaging -> Google Android -> Native Extension -> bấm tích vào ô Package -> OK. Làm tương tự với Apple iOS trong trường hợp có hỗ trợ Apple iOS
+![Add ANE Packaging](./add-ane-packaging.png)
 
 2. Sử dụng ANE
 * Khai báo:
