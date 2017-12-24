@@ -14,6 +14,7 @@
 ## Build
 1. Khi build nếu gặp lỗi sau:
 > Invalid swc file. The extension NameSpace requires the SWF version to be X or lower
+
 Giải pháp: Bổ sung compiler arguments bằng cách click chuột phải vào project, chọn Properties -> Flex Library Compiler -> Additional compiler arguments: _-swf-version=X_
 
 2. File build *.swc sẽ nằm trong thư mục debug. Lấy file library.swf bằng cách giải nén file *.swc
