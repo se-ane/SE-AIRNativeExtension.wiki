@@ -3,17 +3,25 @@
 Yêu cầu:
 
 * Xcode 8.3 trở lên.
-* Adobe AIR SDK.
+* Adobe AIR SDK 3.4 trở lên.
 
-[Latest build: Release 1.0 2017-12-24](https://github.com/se-ane/SE-ANE-iOS-VolumeController/tree/master/release)
+[Latest build: Release 1.3 2017-12-25](https://github.com/se-ane/SE-ANE-iOS-VolumeController/tree/master/release)
 
 ## Build from source
 
 Sử dụng Xcode để build. Apple không hỗ trợ compile Objective-C Cocoa Touch Libraries trên Windows hay Linux.
 
+![Xcode Options](./xcode-build.png)
+
 Architectures: arm64, armv7
 
 Build Active Architectures Only: **No**
+
+![Build Button](./build-button.png)
+
+Sau khi build thành công, sử dụng Finder để lấy file *.a mà Xcode sinh ra.
+
+![Finder](./show-in-finder.png)
 
 Nếu khi build ANE gặp một trong các lỗi sau:
 
@@ -28,7 +36,9 @@ Tham khảo thêm tại [64-bit requirements for iOS apps](http://easynativeexte
 ## Developments
 
 Các AS3 Object được thể hiện trong Objective-C bằng **FREObject**. Do đó I/O của thư viện đến AS3 Lib cần phải thông qua 2 giá trị. Xem thêm tại [Transferring data with AIR Native Extensions for iOS](http://www.adobe.com/devnet/air/articles/transferring-data-ane-ios-pt1.html).
+
 * [**FREContext**](https://help.adobe.com/en_US/air/extensions/WSb464b1207c184b14-2c95362d12937e5c13e-7fff.html)
+
 * [**FREObject**](https://help.adobe.com/en_US/air/extensions/WSb464b1207c184b14-2c95362d12937e5c13e-7ffe.html)
 
 Các hàm được export cần phải khai báo trong mảng FRENamedFunction của hàm ContextInitializer.
