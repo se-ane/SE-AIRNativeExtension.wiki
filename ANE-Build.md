@@ -1,5 +1,13 @@
 # Building ANE File
 
+Yêu cầu:
+
+* [Android *.jar build](./[Android]-ANE-Build.md)
+
+* [iOS *.a build](./[iOS]-ANE-Build.md)
+
+* [AS3](./[AS3]-ANE-Build.md)
+
 ```bash
 build directory
     android
