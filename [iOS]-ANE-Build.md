@@ -1,13 +1,11 @@
+# Build from source
+
 ## Thiết lập môi trường
 
 Yêu cầu:
 
 * Xcode 8.3 trở lên.
 * Adobe AIR SDK 3.4 trở lên.
-
-[Latest build: Release 1.3 2017-12-25](https://github.com/se-ane/SE-ANE-iOS-VolumeController/tree/master/release)
-
-## Build from source
 
 Sử dụng Xcode để build. Apple không hỗ trợ compile Objective-C Cocoa Touch Libraries trên Windows hay Linux.
 
@@ -53,7 +51,8 @@ void ContextInitializer(void* extData, const uint8_t* ctxType, FREContext ctx, u
   func[0].name = (const uint8_t*) "init";
   func[0].functionData = NULL;
   func[0].function = &init;
-  
   *functionsToSet = func;
 }
 ```
+
+[Latest build: Release 1.3 2017-12-25](https://github.com/se-ane/SE-ANE-iOS-VolumeController/tree/master/release)
