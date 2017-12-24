@@ -2,11 +2,11 @@
 
 Yêu cầu:
 
-* [Android *.jar build](./[Android]-ANE-Build.md)
+* [Android *.jar build](./[Android]-ANE-Build)
 
-* [iOS *.a build](./[iOS]-ANE-Build.md)
+* [iOS *.a build](./[iOS]-ANE-Build)
 
-* [AS3](./[AS3]-ANE-Build.md)
+* [AS3](./[AS3]-ANE-Build)
 
 ```bash
 build directory
